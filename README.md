@@ -27,7 +27,7 @@ Sneak to bypass lets you hold sneak to clear a field without replanting. Setting
 
 ## Version Compatibility
 
-- Minecraft: 26.1, 26.1.1, 26.1.2, 26.2, 26.3
+- Minecraft: 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4
 - Fabric Loader: 0.19.3 or higher
 - Fabric API: a build compatible with your Minecraft version
 - Java: 25
